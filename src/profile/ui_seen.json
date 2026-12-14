@@ -10,24 +10,24 @@
       "BadgesOnboardingFromProfile"
     ],
     "lastSeenDailyEvent": "",
-    "newSeasonPopupShownForID": "season_S127",
+    "newSeasonPopupShownForID": "season_S128",
     "localMailsSeenEntries": {
-      "s127_lasvegas_challenges": "1970-01-01T00:00:00Z",
-      "s127_lasvegas_floorislava": "1970-01-01T00:00:00Z",
-      "s127_lasvegas_mega": "1970-01-01T00:00:00Z",
-      "s127_lasvegas_next_season": "1970-01-01T00:00:00Z",
-      "s127_lasvegas_onerun": "1970-01-01T00:00:00Z",
-      "s127_lasvegas_plantinvasion": "1970-01-01T00:00:00Z",
-      "s127_lasvegas_season_challenge": "1970-01-01T00:00:00Z",
-      "s127_lasvegas_seasonhunt": "1970-01-01T00:00:00Z",
-      "s127_lasvegas_showdown": "1970-01-01T00:00:00Z",
-      "s127_lasvegas_soda_rush_1": "1970-01-01T00:00:00Z",
-      "s127_lasvegas_soda_rush_2": "1970-01-01T00:00:00Z",
-      "s127_lasvegas_soda_rush_3": "1970-01-01T00:00:00Z",
-      "s127_lasvegas_updateGame_amazon": "1970-01-01T00:00:00Z",
-      "s127_lasvegas_updateGame_android": "1970-01-01T00:00:00Z",
-      "s127_lasvegas_updateGame_ios": "1970-01-01T00:00:00Z",
-      "s127_lasvegas_welcome": "1970-01-01T00:00:00Z"
+      "s128_northpole_challenges": "1970-01-01T00:00:00Z",
+      "s128_northpole_floorislava": "1970-01-01T00:00:00Z",
+      "s128_northpole_freebie": "1970-01-01T00:00:00Z",
+      "s128_northpole_mega": "1970-01-01T00:00:00Z",
+      "s128_northpole_next_season": "1970-01-01T00:00:00Z",
+      "s128_northpole_plantinvasion": "1970-01-01T00:00:00Z",
+      "s128_northpole_season_challenge": "1970-01-01T00:00:00Z",
+      "s128_northpole_seasonhunt": "1970-01-01T00:00:00Z",
+      "s128_northpole_showdown": "1970-01-01T00:00:00Z",
+      "s128_northpole_soda_rush_1": "1970-01-01T00:00:00Z",
+      "s128_northpole_soda_rush_2": "1970-01-01T00:00:00Z",
+      "s128_northpole_soda_rush_3": "1970-01-01T00:00:00Z",
+      "s128_northpole_updateGame_amazon": "1970-01-01T00:00:00Z",
+      "s128_northpole_updateGame_android": "1970-01-01T00:00:00Z",
+      "s128_northpole_updateGame_ios": "1970-01-01T00:00:00Z",
+      "s128_northpole_welcome": "1970-01-01T00:00:00Z"
     },
     "lastSeenTooltipIds": {
       "youGotMailTip": "1970-01-01T00:00:00Z"
@@ -35,6 +35,76 @@
     "popupSeenInfo": {},
     "lastSeenPopupTime": "1970-01-01T00:00:00Z",
     "promotionsSeenInfo": {
+      "aura_borealis_mega_promo": {
+        "lastSeenTime": "1970-01-01T00:00:00Z",
+        "removeAtTime": "9999-12-31T00:00:00Z",
+        "opened": true
+      },
+      "elf_crew_bundle_promo": {
+        "lastSeenTime": "1970-01-01T00:00:00Z",
+        "removeAtTime": "9999-12-31T00:00:00Z",
+        "opened": true
+      },
+      "flurf_mega_promo": {
+        "lastSeenTime": "1970-01-01T00:00:00Z",
+        "removeAtTime": "9999-12-31T00:00:00Z",
+        "opened": true
+      },
+      "orion_starborn_deluxe_promo": {
+        "lastSeenTime": "1970-01-01T00:00:00Z",
+        "removeAtTime": "9999-12-31T00:00:00Z",
+        "opened": true
+      },
+      "stars_of_the_galaxy_promo": {
+        "lastSeenTime": "1970-01-01T00:00:00Z",
+        "removeAtTime": "9999-12-31T00:00:00Z",
+        "opened": true
+      },
+      "jingle_riders_bundle_promo": {
+        "lastSeenTime": "1970-01-01T00:00:00Z",
+        "removeAtTime": "9999-12-31T00:00:00Z",
+        "opened": true
+      },
+      "sleigh_all_day_bundle_promo": {
+        "lastSeenTime": "1970-01-01T00:00:00Z",
+        "removeAtTime": "9999-12-31T00:00:00Z",
+        "opened": true
+      },
+      "bad_good_bundle_promo": {
+        "lastSeenTime": "1970-01-01T00:00:00Z",
+        "removeAtTime": "9999-12-31T00:00:00Z",
+        "opened": true
+      },
+      "snow_squad_bundle_promo": {
+        "lastSeenTime": "1970-01-01T00:00:00Z",
+        "removeAtTime": "9999-12-31T00:00:00Z",
+        "opened": true
+      },
+      "bot_the_halls_bundle_promo": {
+        "lastSeenTime": "1970-01-01T00:00:00Z",
+        "removeAtTime": "9999-12-31T00:00:00Z",
+        "opened": true
+      },
+      "new_years_bundle_promo": {
+        "lastSeenTime": "1970-01-01T00:00:00Z",
+        "removeAtTime": "9999-12-31T00:00:00Z",
+        "opened": true
+      },
+      "grand_juke_deluxe_bundle_promo": {
+        "lastSeenTime": "1970-01-01T00:00:00Z",
+        "removeAtTime": "9999-12-31T00:00:00Z",
+        "opened": true
+      },
+      "bob_blob_jingle_deluxe_promo": {
+        "lastSeenTime": "1970-01-01T00:00:00Z",
+        "removeAtTime": "9999-12-31T00:00:00Z",
+        "opened": true
+      },
+      "vivienne_glam_deluxe_promo": {
+        "lastSeenTime": "1970-01-01T00:00:00Z",
+        "removeAtTime": "9999-12-31T00:00:00Z",
+        "opened": true
+      },
       "3_offers_skip_ad_tickets": {
         "lastSeenTime": "1970-01-01T00:00:00Z",
         "removeAtTime": "9999-12-31T00:00:00Z",
@@ -85,37 +155,7 @@
         "removeAtTime": "9999-12-31T00:00:00Z",
         "opened": true
       },
-      "bny_crew_bundle_promo": {
-        "lastSeenTime": "1970-01-01T00:00:00Z",
-        "removeAtTime": "9999-12-31T00:00:00Z",
-        "opened": true
-      },
-      "dinomic_duo_promo": {
-        "lastSeenTime": "1970-01-01T00:00:00Z",
-        "removeAtTime": "9999-12-31T00:00:00Z",
-        "opened": true
-      },
-      "fallwarrior_bundle_promo": {
-        "lastSeenTime": "1970-01-01T00:00:00Z",
-        "removeAtTime": "9999-12-31T00:00:00Z",
-        "opened": true
-      },
-      "fox_furious_promo": {
-        "lastSeenTime": "1970-01-01T00:00:00Z",
-        "removeAtTime": "9999-12-31T00:00:00Z",
-        "opened": true
-      },
-      "great_barrier_bundle_promo": {
-        "lastSeenTime": "1970-01-01T00:00:00Z",
-        "removeAtTime": "9999-12-31T00:00:00Z",
-        "opened": true
-      },
       "kawaii_bundle_promo": {
-        "lastSeenTime": "1970-01-01T00:00:00Z",
-        "removeAtTime": "9999-12-31T00:00:00Z",
-        "opened": true
-      },
-      "mr_gobbles_deluxe_promo": {
         "lastSeenTime": "1970-01-01T00:00:00Z",
         "removeAtTime": "9999-12-31T00:00:00Z",
         "opened": true
@@ -175,32 +215,12 @@
         "removeAtTime": "9999-12-31T00:00:00Z",
         "opened": true
       },
-      "pumpkin_spice_bundle_promo": {
+      "S128_crew_bonus": {
         "lastSeenTime": "1970-01-01T00:00:00Z",
         "removeAtTime": "9999-12-31T00:00:00Z",
         "opened": true
       },
-      "queen_of_cards_mega_promo": {
-        "lastSeenTime": "1970-01-01T00:00:00Z",
-        "removeAtTime": "9999-12-31T00:00:00Z",
-        "opened": true
-      },
-      "runa_darko_deluxe_promo": {
-        "lastSeenTime": "1970-01-01T00:00:00Z",
-        "removeAtTime": "9999-12-31T00:00:00Z",
-        "opened": true
-      },
-      "S127_crew_bonus": {
-        "lastSeenTime": "1970-01-01T00:00:00Z",
-        "removeAtTime": "9999-12-31T00:00:00Z",
-        "opened": true
-      },
-      "S127_newStuff": {
-        "lastSeenTime": "1970-01-01T00:00:00Z",
-        "removeAtTime": "9999-12-31T00:00:00Z",
-        "opened": true
-      },
-      "shonen_what_u_got_promo": {
+      "S128_newStuff": {
         "lastSeenTime": "1970-01-01T00:00:00Z",
         "removeAtTime": "9999-12-31T00:00:00Z",
         "opened": true
@@ -216,16 +236,6 @@
         "opened": true
       },
       "skipAds_tickets_pack_promo": {
-        "lastSeenTime": "1970-01-01T00:00:00Z",
-        "removeAtTime": "9999-12-31T00:00:00Z",
-        "opened": true
-      },
-      "super_runner_super_bundle_promo": {
-        "lastSeenTime": "1970-01-01T00:00:00Z",
-        "removeAtTime": "9999-12-31T00:00:00Z",
-        "opened": true
-      },
-      "sybor_monday_deal_promo": {
         "lastSeenTime": "1970-01-01T00:00:00Z",
         "removeAtTime": "9999-12-31T00:00:00Z",
         "opened": true
@@ -296,6 +306,11 @@
         "opened": true
       },
       "uc_flashDeals_slot_07_season_pass": {
+        "lastSeenTime": "1970-01-01T00:00:00Z",
+        "removeAtTime": "9999-12-31T00:00:00Z",
+        "opened": true
+      },
+      "uc_flashDeals_slot_07_collections_in_seasons": {
         "lastSeenTime": "1970-01-01T00:00:00Z",
         "removeAtTime": "9999-12-31T00:00:00Z",
         "opened": true

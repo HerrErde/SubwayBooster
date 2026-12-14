@@ -4,13 +4,12 @@
     "lastSaved": "1970-01-01T00:00:00Z",
     "chainOffers": {},
     "completedChainOffers": [
-      "s126_s127_keys200_chain_offers_promo",
-      "s127_chain_offers_promo_1",
-      "s127_chain_offers_promo_2",
-      "s127_chain_offers_promo_3",
-      "s127_keys75_chain_offers_promo",
-      "s127_keys150_chain_offers_promo",
-      "s127_s128_keys200_chain_offers_promo"
+      "s127_s128_keys200_chain_offers_promo",
+      "s128_chain_offers_promo_1",
+      "s128_chain_offers_promo_2",
+      "s128_chain_offers_promo_3",
+      "s128_s129_keys150_chain_offers_promo",
+      "s128_keys200_chain_offers_promo"
     ]
   }
 }

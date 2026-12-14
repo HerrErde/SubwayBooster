@@ -300,3 +300,6 @@
 | Meihua | `vittorio` |
 | Queen of Cards | `enzo` |
 | Jimbo | `sprinkle` |
+| Aura Borealis | `bunnyBetty` |
+| Flurf | `tsukiChan` |
+| Trino | `kaito` |

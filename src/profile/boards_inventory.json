@@ -4162,6 +4162,38 @@
           }
         }
       },
+      "royalFlash": {
+        "value": {
+          "id": "royalFlash",
+          "ownedUpgrades": {
+            "default": {
+              "value": true
+            },
+            "doubleJump": {
+              "value": true
+            },
+            "glider": {
+              "value": true
+            }
+          }
+        }
+      },
+      "joker": {
+        "value": {
+          "id": "joker",
+          "ownedUpgrades": {
+            "default": {
+              "value": true
+            },
+            "highSpeed": {
+              "value": true
+            },
+            "glider": {
+              "value": true
+            }
+          }
+        }
+      },
       "clockAndRoll": {
         "value": {
           "id": "clockAndRoll",
@@ -4185,9 +4217,9 @@
           }
         }
       },
-      "joker": {
+      "chillingSlime": {
         "value": {
-          "id": "joker",
+          "id": "chillingSlime",
           "ownedUpgrades": {
             "default": {
               "value": true
@@ -4195,23 +4227,56 @@
             "highSpeed": {
               "value": true
             },
-            "glider": {
+            "superJump": {
               "value": true
             }
           }
         }
       },
-      "royalFlash": {
+      "freezyBreezy": {
         "value": {
-          "id": "royalFlash",
+          "id": "freezyBreezy",
           "ownedUpgrades": {
             "default": {
               "value": true
             },
             "doubleJump": {
               "value": true
+            }
+          }
+        }
+      },
+      "icemaker": {
+        "value": {
+          "id": "icemaker",
+          "ownedUpgrades": {
+            "default": {
+              "value": true
             },
-            "glider": {
+            "superJump": {
+              "value": true
+            },
+            "highSpeed": {
+              "value": true
+            }
+          }
+        }
+      },
+      "knitForSpeed": {
+        "value": {
+          "id": "knitForSpeed",
+          "ownedUpgrades": {
+            "default": {
+              "value": true
+            }
+          }
+        }
+      },
+      "lightChaser": {
+        "value": {
+          "id": "lightChaser",
+          "ownedUpgrades": {
+            "default": {
               "value": true
             }
           }

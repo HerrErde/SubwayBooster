@@ -31,6 +31,10 @@
         "id": "sanctuary_frame",
         "isSeen": true
       },
+      "fireworks_frame": {
+        "id": "fireworks_frame",
+        "isSeen": true
+      },
       "earthday_frame": {
         "id": "earthday_frame",
         "isSeen": true
@@ -57,6 +61,10 @@
       },
       "galaxy_frame": {
         "id": "galaxy_frame",
+        "isSeen": true
+      },
+      "aurora_frame": {
+        "id": "aurora_frame",
         "isSeen": true
       },
       "plant_frame": {
@@ -237,6 +245,10 @@
       },
       "pvp_leaderboard_12_frame": {
         "id": "pvp_leaderboard_12_frame",
+        "isSeen": true
+      },
+      "pvp_leaderboard_13_frame": {
+        "id": "pvp_leaderboard_13_frame",
         "isSeen": true
       },
       "stpatrick_frame": {

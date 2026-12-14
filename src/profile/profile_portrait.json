@@ -31,6 +31,10 @@
         "id": "bubbletea_graffiti_portrait",
         "isSeen": true
       },
+      "candycane_graffiti_portrait": {
+        "id": "candycane_graffiti_portrait",
+        "isSeen": true
+      },
       "ballerinatricky_portrait": {
         "id": "ballerinatricky_portrait",
         "isSeen": true
@@ -227,6 +231,10 @@
         "id": "tara_graffiti_portrait",
         "isSeen": true
       },
+      "kedisnowglimse_graffiti_portrait": {
+        "id": "kedisnowglimse_graffiti_portrait",
+        "isSeen": true
+      },
       "alexandre_stanoutfit_portrait": {
         "id": "alexandre_stanoutfit_portrait",
         "isSeen": true
@@ -245,6 +253,10 @@
       },
       "orionstarborn_illustration_portrait": {
         "id": "orionstarborn_illustration_portrait",
+        "isSeen": true
+      },
+      "auraborealis_illustration_portrait": {
+        "id": "auraborealis_illustration_portrait",
         "isSeen": true
       },
       "mariemacaron_illustration_portrait": {
@@ -401,6 +413,10 @@
       },
       "jimbo_illustration_portrait": {
         "id": "jimbo_illustration_portrait",
+        "isSeen": true
+      },
+      "flurf_illustration_portrait": {
+        "id": "flurf_illustration_portrait",
         "isSeen": true
       },
       "pins_illustration_portrait": {

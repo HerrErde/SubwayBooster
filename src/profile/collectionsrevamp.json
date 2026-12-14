@@ -1275,6 +1275,24 @@
             "unlockedAt": "1970-01-01T00:00:00Z",
             "hasSeenUnlock": true
           },
+          "auraBorealis.default": {
+            "id": "auraBorealis.default",
+            "type": 2,
+            "unlockedAt": "1970-01-01T00:00:00Z",
+            "hasSeenUnlock": true
+          },
+          "sunny.frostyDripOutfit": {
+            "id": "sunny.frostyDripOutfit",
+            "type": 2,
+            "unlockedAt": "1970-01-01T00:00:00Z",
+            "hasSeenUnlock": true
+          },
+          "kedi.snowGlimpseOutfit": {
+            "id": "kedi.snowGlimpseOutfit",
+            "type": 2,
+            "unlockedAt": "1970-01-01T00:00:00Z",
+            "hasSeenUnlock": true
+          },
           "snowflake.default": {
             "id": "snowflake.default",
             "type": 3,
@@ -1415,6 +1433,24 @@
           },
           "buckLightdeer.default": {
             "id": "buckLightdeer.default",
+            "type": 3,
+            "unlockedAt": "1970-01-01T00:00:00Z",
+            "hasSeenUnlock": true
+          },
+          "icemaker.default": {
+            "id": "icemaker.default",
+            "type": 3,
+            "unlockedAt": "1970-01-01T00:00:00Z",
+            "hasSeenUnlock": true
+          },
+          "freezyBreezy.default": {
+            "id": "freezyBreezy.default",
+            "type": 3,
+            "unlockedAt": "1970-01-01T00:00:00Z",
+            "hasSeenUnlock": true
+          },
+          "knitForSpeed.default": {
+            "id": "knitForSpeed.default",
             "type": 3,
             "unlockedAt": "1970-01-01T00:00:00Z",
             "hasSeenUnlock": true
@@ -2501,6 +2537,12 @@
             "type": 3,
             "unlockedAt": "1970-01-01T00:00:00Z",
             "hasSeenUnlock": true
+          },
+          "chillingSlime.default": {
+            "id": "chillingSlime.default",
+            "type": 3,
+            "unlockedAt": "1970-01-01T00:00:00Z",
+            "hasSeenUnlock": true
           }
         }
       },
@@ -2707,6 +2749,12 @@
           },
           "runaDarko.default": {
             "id": "runaDarko.default",
+            "type": 2,
+            "unlockedAt": "1970-01-01T00:00:00Z",
+            "hasSeenUnlock": true
+          },
+          "flurf.default": {
+            "id": "flurf.default",
             "type": 2,
             "unlockedAt": "1970-01-01T00:00:00Z",
             "hasSeenUnlock": true
@@ -3836,6 +3884,12 @@
             "unlockedAt": "1970-01-01T00:00:00Z",
             "hasSeenUnlock": true
           },
+          "trino.default": {
+            "id": "trino.default",
+            "type": 2,
+            "unlockedAt": "1970-01-01T00:00:00Z",
+            "hasSeenUnlock": true
+          },
           "toucan.default": {
             "id": "toucan.default",
             "type": 3,
@@ -4066,6 +4120,12 @@
           },
           "flaBingo.default": {
             "id": "flaBingo.default",
+            "type": 3,
+            "unlockedAt": "1970-01-01T00:00:00Z",
+            "hasSeenUnlock": true
+          },
+          "lightChaser.default": {
+            "id": "lightChaser.default",
             "type": 3,
             "unlockedAt": "1970-01-01T00:00:00Z",
             "hasSeenUnlock": true

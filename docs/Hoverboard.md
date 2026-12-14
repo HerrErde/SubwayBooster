@@ -346,3 +346,7 @@
 | Dynasty Drifter | `dynastyDrifter` |
 | Bambooster | `bambooster` |
 | Nimbus Link | `nimbusLink` |
+| Royal Flash | `royalFlash` |
+| Joker | `joker` |
+| Clock and Roll | `clockAndRoll` |
+| Fla-Bingo | `flaBingo` |

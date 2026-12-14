@@ -66,6 +66,60 @@
           "value": 1
         },
         "contextType": 1
+      },
+      "seasonal_score_multiplier_collection_revamp_2a": {
+        "value": {
+          "id": "seasonal_score_multiplier_collection_revamp_2a",
+          "type": 2,
+          "subType": 3,
+          "value": 2
+        },
+        "contextType": 1
+      },
+      "seasonal_score_multiplier_collection_revamp_2b": {
+        "value": {
+          "id": "seasonal_score_multiplier_collection_revamp_2b",
+          "type": 2,
+          "subType": 3,
+          "value": 2
+        },
+        "contextType": 1
+      },
+      "seasonal_score_multiplier_collection_revamp_2c": {
+        "value": {
+          "id": "seasonal_score_multiplier_collection_revamp_2c",
+          "type": 2,
+          "subType": 3,
+          "value": 2
+        },
+        "contextType": 1
+      },
+      "seasonal_score_multiplier_collection_revamp_3a": {
+        "value": {
+          "id": "seasonal_score_multiplier_collection_revamp_3a",
+          "type": 2,
+          "subType": 3,
+          "value": 3
+        },
+        "contextType": 1
+      },
+      "seasonal_score_multiplier_collection_revamp_3b": {
+        "value": {
+          "id": "seasonal_score_multiplier_collection_revamp_3b",
+          "type": 2,
+          "subType": 3,
+          "value": 3
+        },
+        "contextType": 1
+      },
+      "seasonal_score_multiplier_collection_revamp_3c": {
+        "value": {
+          "id": "seasonal_score_multiplier_collection_revamp_3c",
+          "type": 2,
+          "subType": 3,
+          "value": 3
+        },
+        "contextType": 1
       }
     },
     "currencyPickupModifiers": {

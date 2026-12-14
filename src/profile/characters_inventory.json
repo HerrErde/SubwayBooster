@@ -2844,6 +2844,9 @@
           "ownedOutfits": [
             {
               "value": "default"
+            },
+            {
+              "value": "snowGlimpseOutfit"
             }
           ]
         }
@@ -3332,6 +3335,9 @@
           "ownedOutfits": [
             {
               "value": "default"
+            },
+            {
+              "value": "frostyDripOutfit"
             }
           ]
         }
@@ -3990,6 +3996,36 @@
       "jimbo": {
         "value": {
           "id": "jimbo",
+          "ownedOutfits": [
+            {
+              "value": "default"
+            }
+          ]
+        }
+      },
+      "auraBorealis": {
+        "value": {
+          "id": "auraBorealis",
+          "ownedOutfits": [
+            {
+              "value": "default"
+            }
+          ]
+        }
+      },
+      "flurf": {
+        "value": {
+          "id": "flurf",
+          "ownedOutfits": [
+            {
+              "value": "default"
+            }
+          ]
+        }
+      },
+      "trino": {
+        "value": {
+          "id": "trino",
           "ownedOutfits": [
             {
               "value": "default"

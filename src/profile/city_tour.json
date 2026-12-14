@@ -5,7 +5,7 @@
     "cityTourInstances": {},
     "completedCityTours": [],
     "activeGauntletInstance": {
-      "id": "s127_GauntletSodacan_1",
+      "id": "s128_GauntletSodacan_2",
       "tiers": [
         {
           "claimed": true,
@@ -67,9 +67,9 @@
           "goal": 10,
           "reward": {
             "reward": {
-              "type": "Currency",
-              "id": "Hoverboards",
-              "value": 3
+              "type": "ProfileFrame",
+              "id": "candycane_frame",
+              "value": 1
             }
           }
         },
@@ -112,7 +112,7 @@
           "reward": {
             "reward": {
               "type": "Character",
-              "id": "rosie.default",
+              "id": "gingerbot.default",
               "value": 1
             }
           }
